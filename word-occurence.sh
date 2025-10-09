@@ -12,7 +12,7 @@ cat "$1" | tr -s '[:space:][:punct:]' '\n' | tr '[:upper:]' '[:lower:]' | \
 
 
 |------------------------------------------------------------------------------------------------------------------------|
-                        ############## Explanation: ###############
+                        ############## Explanation ###############
 
 # cat "$1": Reads the input file provided as an argument.
 # tr -s '[:space:][:punct:]' '\n': Converts spaces and punctuation into newlines, effectively splitting words.
@@ -26,7 +26,7 @@ cat "$1" | tr -s '[:space:][:punct:]' '\n' | tr '[:upper:]' '[:lower:]' | \
 # This will output the 5 most frequently occurring words in sample.txt along with their counts.
                         
                         
-                        ################ Results: #################
+                        ################ Results #################
 
 # bash -x word-occurence.sh sample.txt --> ran with debug mode to see the steps
 # + '[' 1 -eq 0 ']'
