@@ -12,7 +12,7 @@ LOG_FILE=$(echo $0 | cut -d "." -f1 )
 TIMESTAMP=$(date "+%Y-%m-%d-%H:%M:%S")
 LOG_FILE_NAME="$LOG_DIR/$LOG_FILE-$TIMESTAMP.log"
 
-VAILDATE(){
+VALIDATE(){
     if [ $1 -ne 0 ]
     then 
         echo -e "$2 ... $R FAILURE $N"
@@ -21,7 +21,7 @@ VAILDATE(){
         echo -e "$2 ... $G SUCCESS $N"
     fi
 }
-
+mkdir -p "$LOG_DIR" || { echo "Cannot create $LOG_DIR" >&2; exit 1; }
 echo "Script Started Executing At :$TIMESTAMP" &>>$LOG_FILE_NAME
 if [ $USERID -ne 0 ]
 then
