@@ -1,3 +1,1 @@
-nginx
-Git
-mysql
+nginx Git mysql
