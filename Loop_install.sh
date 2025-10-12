@@ -7,7 +7,7 @@ G="\e[32m"
 Y="\e[33m"
 N="\e[0m"
 
-LOG_DIR= "/var/log/script_outpu_logs"
+LOG_DIR= "/var/log/script-logs"
 LOG_FILE= $(echo $0 |cut -d "." -f1)
 TIMESTAMP= $(date '+%Y-%m-%d-%H:%M:%S')
 LOG_FILE_NAME= "$LOG_DIR/$LOG_FILE-$TIMESTAMP.log"
